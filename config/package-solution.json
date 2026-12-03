@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-editorial-news-suite-client-side-solution",
+    "id": "7f3c9a12-4b8e-4d21-9c5a-8e1f04b72d91",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Vystartas V. (Open Source MIT)",
+      "websiteUrl": "https://github.com/vystartasv/spfx-editorial-news-suite",
+      "privacyUrl": "https://github.com/vystartasv/spfx-editorial-news-suite",
+      "termsOfUseUrl": "https://github.com/vystartasv/spfx-editorial-news-suite",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Editorial News Suite \u2014 5-layout SharePoint News Web Part & Extension Pack"
+      },
+      "longDescription": {
+        "default": "Production-grade SharePoint Framework 1.24.2 News Web Part with 5 editorial layouts, live SitePages/List data adapters, deterministic mock showcase mode, Breaking News Header Banner extension, and ListView Curation Command Set."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Editorial News Suite Feature",
+        "description": "Activates the Editorial News Web Part, Breaking News Ticker Customizer, and News Curation Command Set.",
+        "id": "2a9d6e41-8c3b-4f72-b104-5d8e91c34a62",
+        "version": "1.0.0.0",
+        "assets": {
+          "elementManifests": [
+            "elements.xml"
+          ]
+        }
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-editorial-news-suite.sppkg"
+  }
+}

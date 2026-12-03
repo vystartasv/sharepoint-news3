@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-extension-manifest.schema.json",
+  "id": "6b1e9d54-2f7a-4c83-a418-9d2c74b10e83",
+  "alias": "NewsCurationCommandSet",
+  "componentType": "Extension",
+  "extensionType": "ListViewCommandSet",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "items": {
+    "TOGGLE_FEATURED": {
+      "title": { "default": "Toggle Featured News" },
+      "iconImageUrl": "",
+      "type": "command"
+    },
+    "EXPORT_NEWS_JSON": {
+      "title": { "default": "Copy Editorial JSON" },
+      "iconImageUrl": "",
+      "type": "command"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "9e4b1c73-5a2d-48f6-8319-7c2d60e85f14",
+  "alias": "EditorialNewsWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "SharePointFullPage", "TeamsTab"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": { "default": "Communication & Editorial" },
+      "title": { "default": "Editorial News Hub" },
+      "description": {
+        "default": "Multi-layout editorial newsroom web part with native SharePoint theme adaptation, interactive category filtering, and SitePages/List/Showcase support."
+      },
+      "officeFabricIconFontName": "News",
+      "properties": {
+        "headingTitle": "",
+        "subtitle": "",
+        "layout": "broadsheet",
+        "sourceMode": "auto",
+        "showcaseEdition": "cloudEngineering",
+        "customListTitle": "Editorial News",
+        "maxItems": 6,
+        "sortOrder": "featuredFirst",
+        "onlyFeatured": false,
+        "showToolbar": true,
+        "showSearch": true,
+        "showCategoryPills": true,
+        "showAuthorInfo": true,
+        "showReadingTime": true,
+        "showEngagementMetrics": true,
+        "openInQuickReader": true
+      }
+    }
+  ]
+}

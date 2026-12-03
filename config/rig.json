@@ -1,0 +1,4 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/rig-config/v1/rig.schema.json",
+  "rigPackageName": "@microsoft/spfx-web-build-rig"
+}

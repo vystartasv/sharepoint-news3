@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://{tenantDomain}/sites/dev/SitePages/Editorial-News-Showcase.aspx"
+    },
+    "newsTicker": {
+      "pageUrl": "https://{tenantDomain}/sites/dev/SitePages/Editorial-News-Showcase.aspx",
+      "customActions": {
+        "4c8a2f19-7d3e-41b5-9620-3f1a85d92e47": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "enabled": true,
+            "badgeText": "NEWS",
+            "message": "The Editorial News Suite is active on this site."
+          }
+        }
+      }
+    },
+    "newsCuration": {
+      "pageUrl": "https://{tenantDomain}/sites/dev/Lists/EditorialNews/AllItems.aspx",
+      "customActions": {
+        "6b1e9d54-2f7a-4c83-a418-9d2c74b10e83": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {}
+        }
+      }
+    }
+  }
+}

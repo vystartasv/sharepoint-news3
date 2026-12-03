@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+    <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#382a2c" /><stop offset="100%" stop-color="#76504d" />
+    </linearGradient></defs>
+    <rect width="960" height="540" fill="url(#bg)" /><g stroke="#e6b58d" stroke-width="2" opacity="0.35">
+      <line x1="560" y1="160" x2="710" y2="250" /><line x1="710" y1="250" x2="840" y2="140" />
+      <line x1="710" y1="250" x2="810" y2="380" /><line x1="560" y1="160" x2="610" y2="360" /></g>
+      <circle cx="560" cy="160" r="12" fill="#ffffff" opacity="0.6" /><circle cx="710" cy="250" r="18" fill="#e6b58d" opacity="0.7" />
+      <circle cx="840" cy="140" r="10" fill="#ffffff" opacity="0.5" /><circle cx="810" cy="380" r="14" fill="#e6b58d" opacity="0.6" />
+    <rect x="56" y="54" width="12" height="12" rx="2" fill="#e6b58d" />
+    <text x="80" y="65" fill="#ffffff" opacity="0.82" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5">ONBOARDING</text>
+  </svg>

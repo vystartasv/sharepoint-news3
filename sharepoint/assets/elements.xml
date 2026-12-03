@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+  <CustomAction
+    Title="EditorialNewsTicker"
+    Location="ClientSideExtension.ApplicationCustomizer"
+    ClientSideComponentId="4c8a2f19-7d3e-41b5-9620-3f1a85d92e47"
+    ClientSideComponentProperties="{&quot;enabled&quot;:true,&quot;badgeText&quot;:&quot;NEWS&quot;,&quot;message&quot;:&quot;The Editorial News Suite is active on this site.&quot;}">
+  </CustomAction>
+  <CustomAction
+    Title="EditorialNewsCuration"
+    Location="ClientSideExtension.ListViewCommandSet.CommandBar"
+    RegistrationId="100"
+    RegistrationType="List"
+    ClientSideComponentId="6b1e9d54-2f7a-4c83-a418-9d2c74b10e83"
+    ClientSideComponentProperties="{}">
+  </CustomAction>
+</Elements>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+    <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#102d46" /><stop offset="100%" stop-color="#1d6477" />
+    </linearGradient></defs>
+    <rect width="960" height="540" fill="url(#bg)" /><g opacity="0.22" stroke="#75d4df" stroke-width="1.5">
+      <line x1="80" y1="0" x2="80" y2="540" /><line x1="240" y1="0" x2="240" y2="540" />
+      <line x1="400" y1="0" x2="400" y2="540" /><line x1="560" y1="0" x2="560" y2="540" />
+      <line x1="720" y1="0" x2="720" y2="540" /><line x1="880" y1="0" x2="880" y2="540" />
+      <line x1="0" y1="120" x2="960" y2="120" /><line x1="0" y1="270" x2="960" y2="270" />
+      <line x1="0" y1="420" x2="960" y2="420" /></g>
+      <rect x="560" y="120" width="160" height="150" fill="#75d4df" opacity="0.28" />
+      <rect x="720" y="270" width="160" height="150" fill="#ffffff" opacity="0.12" />
+    <rect x="56" y="54" width="12" height="12" rx="2" fill="#75d4df" />
+    <text x="80" y="65" fill="#ffffff" opacity="0.82" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5">RELIABILITY</text>
+  </svg>
