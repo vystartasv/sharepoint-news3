@@ -2,7 +2,11 @@
 
 **A SharePoint newsroom with the clarity of a publication and the controls of a modern product.** Five editorial views, native theme adaptation, a slide-over reader, and real SharePoint news data in one SPFx package.
 
-## Three editorial editions
+## Showcase gallery
+
+The live SharePoint page below includes all three pitch editions and all five reading layouts. Every screenshot is linked directly in this README so the full-size capture is easy to open.
+
+### Three editorial editions
 
 Each edition pairs a distinct communications audience with a curated set of stories and original vector cover art. Choose an edition in the web part properties, then switch layouts on the page.
 
@@ -22,22 +26,25 @@ Use the [showcase review bar](docs/showcase-quality.md) before a customer presen
 
 The published SharePoint validation page is available at [Editorial News Suite](https://workswithagents.sharepoint.com/sites/spfx-validation-lab/SitePages/Page%285%29.aspx). It runs the deployed SPFx package with Cloud Engineering as the live default. The captures below show all three pitch editions and the five layouts from the live web part.
 
-| Product Design | Cloud Engineering | People Operations |
+| Product Design · Broadsheet | Cloud Engineering · Broadsheet | People Operations · Broadsheet |
 | --- | --- | --- |
 | <img src="docs/showcase/screenshots/product-design-broadsheet.png" alt="Product Design Broadsheet with a photographed prototype review story" width="100%"> | <img src="docs/showcase/screenshots/cloud-engineering-broadsheet.png" alt="Cloud Engineering Broadsheet with a photographed platform engineering story" width="100%"> | <img src="docs/showcase/screenshots/people-operations-broadsheet.png" alt="People Operations Broadsheet with a photographed new teammate welcome story" width="100%"> |
 
 The interface labels fallback stories as fictional. The lead photographs are AI-generated illustrations of those fictional stories, not documentary photos of real teams.
 
-### Five editorial layouts
+### All five editorial layouts
 
-| Grid | Magazine | Brief | Spotlight |
-| --- | --- | --- | --- |
-| <img src="docs/showcase/screenshots/cloud-engineering-grid.png" alt="Cloud Engineering editorial grid view" width="100%"> | <img src="docs/showcase/screenshots/cloud-engineering-magazine.png" alt="Cloud Engineering magazine split view" width="100%"> | <img src="docs/showcase/screenshots/cloud-engineering-brief.png" alt="Cloud Engineering compact brief view" width="100%"> | <img src="docs/showcase/screenshots/cloud-engineering-spotlight.png" alt="Cloud Engineering spotlight view" width="100%"> |
+| Broadsheet | Editorial Grid | Magazine Split |
+| --- | --- | --- |
+| [<img src="docs/showcase/screenshots/cloud-engineering-broadsheet.png" alt="Cloud Engineering Broadsheet: lead story, secondary rail, and supporting stories" width="100%">](docs/showcase/screenshots/cloud-engineering-broadsheet.png) | [<img src="docs/showcase/screenshots/cloud-engineering-grid.png" alt="Cloud Engineering Editorial Grid view" width="100%">](docs/showcase/screenshots/cloud-engineering-grid.png) | [<img src="docs/showcase/screenshots/cloud-engineering-magazine.png" alt="Cloud Engineering Magazine Split view" width="100%">](docs/showcase/screenshots/cloud-engineering-magazine.png) |
 
-<details>
-<summary>View the full-length narrow-screen capture</summary>
-<p align="center"><img src="docs/showcase/screenshots/cloud-engineering-mobile.png" alt="Full-length narrow-screen view of the Cloud Engineering newsroom; all six fictional stories stack into one readable column" width="320"></p>
-</details>
+| Compact Brief | Spotlight |
+| --- | --- |
+| [<img src="docs/showcase/screenshots/cloud-engineering-brief.png" alt="Cloud Engineering Compact Brief view" width="100%">](docs/showcase/screenshots/cloud-engineering-brief.png) | [<img src="docs/showcase/screenshots/cloud-engineering-spotlight.png" alt="Cloud Engineering Spotlight view" width="100%">](docs/showcase/screenshots/cloud-engineering-spotlight.png) |
+
+### Mobile layout
+
+[Open the full-length mobile capture](docs/showcase/screenshots/cloud-engineering-mobile.png) · All six fictional stories stack into one readable column at a 390px viewport.
 
 ## Five ways to read the newsroom
 
