@@ -3,7 +3,7 @@
   "solution": {
     "name": "spfx-editorial-news-suite-client-side-solution",
     "id": "7f3c9a12-4b8e-4d21-9c5a-8e1f04b72d91",
-    "version": "1.0.1.0",
+  "version": "1.0.3.0",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "isDomainIsolated": false,

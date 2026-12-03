@@ -12,13 +12,13 @@ Each edition pairs a distinct communications audience with a curated set of stor
 
 <table>
 <tr>
-<td width="33%"><img src="assets/showcase/product-design-hero.webp" alt="A product designer compares unbranded prototypes in a bright studio" width="100%"><strong>Product Design</strong><br>Apple-inspired studio concept: product craft, customer research, accessibility, and design systems.</td>
-<td width="33%"><img src="assets/showcase/cloud-engineering-hero.webp" alt="Two platform engineers review a service topology in a modern operations studio" width="100%"><strong>Cloud Engineering</strong><br>Microsoft-inspired newsroom concept: platform reliability, engineering strategy, field impact, and operations.</td>
-<td width="33%"><img src="assets/showcase/people-operations-hero.webp" alt="A colleague welcomes a new teammate in a bright office lounge" width="100%"><strong>People Operations</strong><br>Google-inspired employee experience concept: onboarding, growth, benefits, and employee voice.</td>
+<td width="33%"><img src="assets/showcase/product-design-hero.webp" alt="A designer sketches an app flow in a notebook beside a keyboard" width="100%"><strong>Product Design</strong><br>Apple-inspired studio concept: product craft, customer research, accessibility, and design systems.</td>
+<td width="33%"><img src="assets/showcase/cloud-engineering-hero.webp" alt="A close view of server racks and network hardware" width="100%"><strong>Cloud Engineering</strong><br>Microsoft-inspired newsroom concept: platform reliability, engineering strategy, field impact, and operations.</td>
+<td width="33%"><img src="assets/showcase/people-operations-hero.webp" alt="Colleagues collaborate around a desktop computer in an office" width="100%"><strong>People Operations</strong><br>Google-inspired employee experience concept: onboarding, growth, benefits, and employee voice.</td>
 </tr>
 </table>
 
-These are fictional, unaffiliated concepts. People, organizations, stories, and engagement figures are sample data; the original photographs are AI-generated illustrations of those fictional stories, and the vector covers are original. No company logos are used.
+These are fictional, unaffiliated concepts. People, organizations, stories, and engagement figures are sample data. Every story image is a real stock photograph used illustratively; the photographs do not depict the fictional organizations or endorse them. Photographer credits, source links, license details, and crop notes are in [the asset credits](assets/showcase/ATTRIBUTION.md).
 
 Use the [showcase review bar](docs/showcase-quality.md) before a customer presentation. It covers story credibility, responsive behavior, all five views, keyboard access, theme variants, and screenshot framing.
 
@@ -30,7 +30,7 @@ The published SharePoint validation page is available at [Editorial News Suite](
 | --- | --- | --- |
 | <img src="docs/showcase/screenshots/product-design-broadsheet.png" alt="Product Design Broadsheet with a photographed prototype review story" width="100%"> | <img src="docs/showcase/screenshots/cloud-engineering-broadsheet.png" alt="Cloud Engineering Broadsheet with a photographed platform engineering story" width="100%"> | <img src="docs/showcase/screenshots/people-operations-broadsheet.png" alt="People Operations Broadsheet with a photographed new teammate welcome story" width="100%"> |
 
-The interface labels fallback stories as fictional. The lead photographs are AI-generated illustrations of those fictional stories, not documentary photos of real teams.
+The interface labels fallback stories as fictional. Story photographs are illustrative stock images, not documentary photos of the fictional teams.
 
 ### All five editorial layouts
 

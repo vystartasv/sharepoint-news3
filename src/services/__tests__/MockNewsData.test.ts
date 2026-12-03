@@ -32,15 +32,12 @@ describe('editorial pitch editions', () => {
     );
   });
 
-  it('uses an original photographic lead image for each pitch edition', () => {
+  it('uses locally bundled photographs for every story in each pitch edition', () => {
     Object.values(MOCK_SHOWCASE_ARTICLES_BY_EDITION).forEach((articles) => {
-      expect(articles[0].bannerImageUrl).toContain('.webp');
-      expect(articles[0].bannerImageAlt).not.toMatch(/abstract editorial cover/i);
+      articles.forEach((article) => {
+        expect(article.bannerImageUrl).toContain('.webp');
+        expect(article.bannerImageAlt).not.toMatch(/abstract editorial cover/i);
+      });
     });
-  });
-
-  it('escapes punctuation in vector cover labels', () => {
-    const cover = MOCK_SHOWCASE_ARTICLES_BY_EDITION.peopleOperations[4].bannerImageUrl;
-    expect(decodeURIComponent(cover.split(',')[1])).toContain('LEARNING &amp; GROWTH');
   });
 });

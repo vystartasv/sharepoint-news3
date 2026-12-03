@@ -2,63 +2,24 @@ import { INewsArticle, ShowcaseEdition } from '../models/INewsArticle';
 import cloudEngineeringHero from '../../assets/showcase/cloud-engineering-hero.webp';
 import peopleOperationsHero from '../../assets/showcase/people-operations-hero.webp';
 import productDesignHero from '../../assets/showcase/product-design-hero.webp';
-
-function createEditorialCoverSvg(
-  paletteStart: string,
-  paletteEnd: string,
-  accent: string,
-  kicker: string,
-  motif: 'grid' | 'waves' | 'rings' | 'bars' | 'prism' | 'nodes'
-): string {
-  let patternSvg = '';
-  if (motif === 'grid') {
-    patternSvg = `<g opacity="0.22" stroke="${accent}" stroke-width="1.5">
-      <line x1="80" y1="0" x2="80" y2="540" /><line x1="240" y1="0" x2="240" y2="540" />
-      <line x1="400" y1="0" x2="400" y2="540" /><line x1="560" y1="0" x2="560" y2="540" />
-      <line x1="720" y1="0" x2="720" y2="540" /><line x1="880" y1="0" x2="880" y2="540" />
-      <line x1="0" y1="120" x2="960" y2="120" /><line x1="0" y1="270" x2="960" y2="270" />
-      <line x1="0" y1="420" x2="960" y2="420" /></g>
-      <rect x="560" y="120" width="160" height="150" fill="${accent}" opacity="0.28" />
-      <rect x="720" y="270" width="160" height="150" fill="#ffffff" opacity="0.12" />`;
-  } else if (motif === 'waves') {
-    patternSvg = `<path d="M0,360 C240,260 440,460 720,310 C820,255 900,290 960,320 L960,540 L0,540 Z" fill="${accent}" opacity="0.26" />
-      <path d="M0,410 C280,330 480,490 780,370 C860,340 920,360 960,380 L960,540 L0,540 Z" fill="#ffffff" opacity="0.14" />`;
-  } else if (motif === 'rings') {
-    patternSvg = `<circle cx="740" cy="250" r="190" fill="none" stroke="${accent}" stroke-width="2" opacity="0.35" />
-      <circle cx="740" cy="250" r="130" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.22" />
-      <circle cx="740" cy="250" r="70" fill="${accent}" opacity="0.28" />`;
-  } else if (motif === 'bars') {
-    patternSvg = `<g fill="${accent}" opacity="0.3">
-      <rect x="540" y="280" width="38" height="180" rx="6" /><rect x="598" y="210" width="38" height="250" rx="6" />
-      <rect x="656" y="150" width="38" height="310" rx="6" /><rect x="714" y="190" width="38" height="270" rx="6" />
-      <rect x="772" y="110" width="38" height="350" rx="6" /></g>`;
-  } else if (motif === 'prism') {
-    patternSvg = `<polygon points="620,90 880,440 480,440" fill="${accent}" opacity="0.28" />
-      <polygon points="730,140 920,440 610,440" fill="#ffffff" opacity="0.14" />`;
-  } else {
-    patternSvg = `<g stroke="${accent}" stroke-width="2" opacity="0.35">
-      <line x1="560" y1="160" x2="710" y2="250" /><line x1="710" y1="250" x2="840" y2="140" />
-      <line x1="710" y1="250" x2="810" y2="380" /><line x1="560" y1="160" x2="610" y2="360" /></g>
-      <circle cx="560" cy="160" r="12" fill="#ffffff" opacity="0.6" /><circle cx="710" cy="250" r="18" fill="${accent}" opacity="0.7" />
-      <circle cx="840" cy="140" r="10" fill="#ffffff" opacity="0.5" /><circle cx="810" cy="380" r="14" fill="${accent}" opacity="0.6" />`;
-  }
-
-  const safeKicker = kicker.toUpperCase().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
-    <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="${paletteStart}" /><stop offset="100%" stop-color="${paletteEnd}" />
-    </linearGradient></defs>
-    <rect width="960" height="540" fill="url(#bg)" />${patternSvg}
-    <rect x="56" y="54" width="12" height="12" rx="2" fill="${accent}" />
-    <text x="80" y="65" fill="#ffffff" opacity="0.82" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5">${safeKicker}</text>
-  </svg>`;
-  return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
-}
+import cloudOperations from '../../assets/showcase/team-laptops.webp';
+import calendarPlanning from '../../assets/showcase/calendar.webp';
+import designStudio from '../../assets/showcase/design-studio.webp';
+import designSystem from '../../assets/showcase/design-system.webp';
+import accessibilityPhoto from '../../assets/showcase/accessibility.webp';
+import whiteboardReview from '../../assets/showcase/whiteboard.webp';
+import codingPhoto from '../../assets/showcase/coding.webp';
+import benefitsPhoto from '../../assets/showcase/benefits.webp';
+import windEnergy from '../../assets/showcase/wind.webp';
+import teamWorkshop from '../../assets/showcase/team-whiteboard.webp';
+import engineeringReview from '../../assets/showcase/engineers.webp';
+import employeeCulture from '../../assets/showcase/employee-culture.webp';
+import notebookPhoto from '../../assets/showcase/notebook.webp';
+import conversationPhoto from '../../assets/showcase/conversation.webp';
 
 export const MOCK_SHOWCASE_ARTICLES: INewsArticle[] = createPitchArticles(
   'cloudEngineering',
   'Cloud Engineering',
-  ['#102d46', '#1d6477', '#75d4df'],
   [
     {
       title: 'One reliability view connects service health across regions',
@@ -70,9 +31,8 @@ export const MOCK_SHOWCASE_ARTICLES: INewsArticle[] = createPitchArticles(
       featured: true,
       author: 'Elena Petrova',
       role: 'Platform Reliability Lead',
-      motif: 'grid',
       imageUrl: cloudEngineeringHero,
-      imageAlt: 'Two platform engineers review a service topology together in a modern operations studio.',
+      imageAlt: 'A close view of network and server equipment inside a data center.',
     },
     {
       title: 'Traffic planning begins for the year-end change window',
@@ -83,7 +43,8 @@ export const MOCK_SHOWCASE_ARTICLES: INewsArticle[] = createPitchArticles(
       readingTimeMinutes: 4,
       author: 'Ravi Mehta',
       role: 'Director of Cloud Operations',
-      motif: 'bars',
+      imageUrl: cloudOperations,
+      imageAlt: 'Two colleagues plan work together at laptops and a whiteboard.',
     },
     {
       title: 'A clearer path from prototype to governed AI service',
@@ -94,7 +55,8 @@ export const MOCK_SHOWCASE_ARTICLES: INewsArticle[] = createPitchArticles(
       readingTimeMinutes: 6,
       author: 'Tomasz Kowalski',
       role: 'Principal Cloud Architect',
-      motif: 'nodes',
+      imageUrl: codingPhoto,
+      imageAlt: 'A software engineer works at a computer in a focused workspace.',
     },
     {
       title: 'Customer field notes: resilient telemetry for energy operators',
@@ -105,7 +67,8 @@ export const MOCK_SHOWCASE_ARTICLES: INewsArticle[] = createPitchArticles(
       readingTimeMinutes: 5,
       author: 'Soren Lindqvist',
       role: 'Principal Solutions Architect',
-      motif: 'waves',
+      imageUrl: windEnergy,
+      imageAlt: 'Wind turbines stand across a green field under an open sky.',
     },
     {
       title: 'Design review: making internal tools easier to operate',
@@ -116,7 +79,8 @@ export const MOCK_SHOWCASE_ARTICLES: INewsArticle[] = createPitchArticles(
       readingTimeMinutes: 4,
       author: 'Priya Nair',
       role: 'Director of Product Design',
-      motif: 'rings',
+      imageUrl: engineeringReview,
+      imageAlt: 'Two engineers discuss a technical project beside a whiteboard.',
     },
     {
       title: 'Open-source telemetry adapters enter community preview',
@@ -127,7 +91,8 @@ export const MOCK_SHOWCASE_ARTICLES: INewsArticle[] = createPitchArticles(
       readingTimeMinutes: 3,
       author: 'David Chen',
       role: 'Staff Open-Source Maintainer',
-      motif: 'prism',
+      imageUrl: teamWorkshop,
+      imageAlt: 'Colleagues share ideas around a whiteboard in a bright office.',
     },
   ]
 );
@@ -142,15 +107,13 @@ interface IStoryDraft {
   featured?: boolean;
   author: string;
   role: string;
-  motif: 'grid' | 'waves' | 'rings' | 'bars' | 'prism' | 'nodes';
-  imageUrl?: string;
-  imageAlt?: string;
+  imageUrl: string;
+  imageAlt: string;
 }
 
 function createPitchArticles(
   edition: ShowcaseEdition,
   kicker: string,
-  colors: [string, string, string],
   stories: IStoryDraft[]
 ): INewsArticle[] {
   return stories.map((story, index) => {
@@ -165,14 +128,8 @@ function createPitchArticles(
       publishedDate: story.date,
       readingTimeMinutes: story.readingTimeMinutes,
       isFeatured: Boolean(story.featured),
-      bannerImageUrl: story.imageUrl || createEditorialCoverSvg(
-        colors[0],
-        colors[1],
-        colors[2],
-        story.category,
-        story.motif
-      ),
-      bannerImageAlt: story.imageAlt || `${story.category} abstract editorial cover`,
+      bannerImageUrl: story.imageUrl,
+      bannerImageAlt: story.imageAlt,
       articleUrl: `#story/${id}`,
       author: {
         displayName: story.author,
@@ -192,7 +149,6 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
   productDesign: createPitchArticles(
     'productDesign',
     'Product Design',
-    ['#302b37', '#655467', '#d5b391'],
     [
       {
         title: 'A shared design language, from first sketch to shipped screen',
@@ -204,9 +160,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         featured: true,
         author: 'Maya Chen',
         role: 'Design Systems Lead',
-        motif: 'rings',
         imageUrl: productDesignHero,
-        imageAlt: 'A product designer compares unbranded prototypes in a bright design studio.',
+        imageAlt: 'A designer sketches an app flow in a notebook beside a keyboard.',
       },
       {
         title: 'Research notes: where small-screen workflows lose momentum',
@@ -217,7 +172,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 4,
         author: 'Leo Park',
         role: 'Principal Researcher',
-        motif: 'waves',
+        imageUrl: designStudio,
+        imageAlt: 'Designers collaborate on a product in a warm, modern studio.',
       },
       {
         title: 'Accessibility review opens for the next interface release',
@@ -228,7 +184,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 3,
         author: 'Amina Yusuf',
         role: 'Accessibility Design Lead',
-        motif: 'grid',
+        imageUrl: accessibilityPhoto,
+        imageAlt: 'A person uses a Braille display and keyboard.',
       },
       {
         title: 'Motion principles make complex changes easier to follow',
@@ -239,7 +196,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 4,
         author: 'Noah Williams',
         role: 'Interaction Designer',
-        motif: 'prism',
+        imageUrl: whiteboardReview,
+        imageAlt: 'A designer shares ideas beside notes on a whiteboard.',
       },
       {
         title: 'Studio critique: bring a difficult product decision',
@@ -250,7 +208,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 2,
         author: 'Sofia Martin',
         role: 'Design Director',
-        motif: 'nodes',
+        imageUrl: notebookPhoto,
+        imageAlt: 'A hand sketches ideas in an open notebook.',
       },
       {
         title: 'Field guide: writing interface copy that earns its space',
@@ -261,7 +220,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 3,
         author: 'Elliot Brooks',
         role: 'Content Designer',
-        motif: 'bars',
+        imageUrl: designSystem,
+        imageAlt: 'A tablet displays a carefully arranged set of color and interface styles.',
       },
     ]
   ),
@@ -269,7 +229,6 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
   peopleOperations: createPitchArticles(
     'peopleOperations',
     'People Operations',
-    ['#382a2c', '#76504d', '#e6b58d'],
     [
       {
         title: 'A more human first week: the new team welcome path',
@@ -281,9 +240,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         featured: true,
         author: 'Nadia Ali',
         role: 'Onboarding Program Lead',
-        motif: 'nodes',
         imageUrl: peopleOperationsHero,
-        imageAlt: 'A colleague welcomes a new teammate in a bright office lounge.',
+        imageAlt: 'Colleagues collaborate around a desktop computer in an office.',
       },
       {
         title: 'Manager roundtable: making growth conversations useful',
@@ -294,7 +252,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 3,
         author: 'Oliver Grant',
         role: 'People Partner',
-        motif: 'rings',
+        imageUrl: conversationPhoto,
+        imageAlt: 'Two colleagues talk through a work topic beside a whiteboard.',
       },
       {
         title: 'Benefits guide refreshed for the year ahead',
@@ -305,7 +264,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 5,
         author: 'Priya Shah',
         role: 'Benefits Operations Manager',
-        motif: 'waves',
+        imageUrl: benefitsPhoto,
+        imageAlt: 'A clinician holds a phone during a healthcare consultation.',
       },
       {
         title: 'Listening sessions turn employee feedback into next steps',
@@ -316,7 +276,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 4,
         author: 'Jordan Reed',
         role: 'Employee Experience Lead',
-        motif: 'grid',
+        imageUrl: employeeCulture,
+        imageAlt: 'Two colleagues review team values together at a whiteboard.',
       },
       {
         title: 'Internal mobility: find a mentor for your next move',
@@ -327,7 +288,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 3,
         author: 'Grace Kim',
         role: 'Talent Development Partner',
-        motif: 'prism',
+        imageUrl: teamWorkshop,
+        imageAlt: 'A colleague presents an idea to a collaborating team.',
       },
       {
         title: 'People calendar: key dates and support this month',
@@ -338,7 +300,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         readingTimeMinutes: 2,
         author: 'Mateo Silva',
         role: 'People Operations Coordinator',
-        motif: 'bars',
+        imageUrl: calendarPlanning,
+        imageAlt: 'A desk calendar sits beside books and planning materials.',
       },
     ]
   ),
