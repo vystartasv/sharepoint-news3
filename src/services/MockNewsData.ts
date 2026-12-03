@@ -1,4 +1,7 @@
 import { INewsArticle, ShowcaseEdition } from '../models/INewsArticle';
+import cloudEngineeringHero from '../../assets/showcase/cloud-engineering-hero.webp';
+import peopleOperationsHero from '../../assets/showcase/people-operations-hero.webp';
+import productDesignHero from '../../assets/showcase/product-design-hero.webp';
 
 function createEditorialCoverSvg(
   paletteStart: string,
@@ -40,13 +43,14 @@ function createEditorialCoverSvg(
       <circle cx="840" cy="140" r="10" fill="#ffffff" opacity="0.5" /><circle cx="810" cy="380" r="14" fill="${accent}" opacity="0.6" />`;
   }
 
+  const safeKicker = kicker.toUpperCase().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
     <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="${paletteStart}" /><stop offset="100%" stop-color="${paletteEnd}" />
     </linearGradient></defs>
     <rect width="960" height="540" fill="url(#bg)" />${patternSvg}
     <rect x="56" y="54" width="12" height="12" rx="2" fill="${accent}" />
-    <text x="80" y="65" fill="#ffffff" opacity="0.82" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5">${kicker.toUpperCase()}</text>
+    <text x="80" y="65" fill="#ffffff" opacity="0.82" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5">${safeKicker}</text>
   </svg>`;
   return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
 }
@@ -67,6 +71,8 @@ export const MOCK_SHOWCASE_ARTICLES: INewsArticle[] = createPitchArticles(
       author: 'Elena Petrova',
       role: 'Platform Reliability Lead',
       motif: 'grid',
+      imageUrl: cloudEngineeringHero,
+      imageAlt: 'Two platform engineers review a service topology together in a modern operations studio.',
     },
     {
       title: 'Traffic planning begins for the year-end change window',
@@ -137,6 +143,8 @@ interface IStoryDraft {
   author: string;
   role: string;
   motif: 'grid' | 'waves' | 'rings' | 'bars' | 'prism' | 'nodes';
+  imageUrl?: string;
+  imageAlt?: string;
 }
 
 function createPitchArticles(
@@ -157,14 +165,14 @@ function createPitchArticles(
       publishedDate: story.date,
       readingTimeMinutes: story.readingTimeMinutes,
       isFeatured: Boolean(story.featured),
-      bannerImageUrl: createEditorialCoverSvg(
+      bannerImageUrl: story.imageUrl || createEditorialCoverSvg(
         colors[0],
         colors[1],
         colors[2],
         story.category,
         story.motif
       ),
-      bannerImageAlt: `${story.category} abstract editorial cover`,
+      bannerImageAlt: story.imageAlt || `${story.category} abstract editorial cover`,
       articleUrl: `#story/${id}`,
       author: {
         displayName: story.author,
@@ -197,6 +205,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         author: 'Maya Chen',
         role: 'Design Systems Lead',
         motif: 'rings',
+        imageUrl: productDesignHero,
+        imageAlt: 'A product designer compares unbranded prototypes in a bright design studio.',
       },
       {
         title: 'Research notes: where small-screen workflows lose momentum',
@@ -272,6 +282,8 @@ export const MOCK_SHOWCASE_ARTICLES_BY_EDITION: Record<ShowcaseEdition, INewsArt
         author: 'Nadia Ali',
         role: 'Onboarding Program Lead',
         motif: 'nodes',
+        imageUrl: peopleOperationsHero,
+        imageAlt: 'A colleague welcomes a new teammate in a bright office lounge.',
       },
       {
         title: 'Manager roundtable: making growth conversations useful',

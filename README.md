@@ -8,25 +8,36 @@ Each edition pairs a distinct communications audience with a curated set of stor
 
 <table>
 <tr>
-<td width="33%"><img src="docs/showcase/productDesign.svg" alt="Abstract Product Design editorial cover" width="100%"><strong>Product Design</strong><br>Apple-inspired studio concept: product craft, customer research, accessibility, and design systems.</td>
-<td width="33%"><img src="docs/showcase/cloudEngineering.svg" alt="Abstract Cloud Engineering editorial cover" width="100%"><strong>Cloud Engineering</strong><br>Microsoft-inspired newsroom concept: platform reliability, engineering strategy, field impact, and operations.</td>
-<td width="33%"><img src="docs/showcase/peopleOperations.svg" alt="Abstract People Operations editorial cover" width="100%"><strong>People Operations</strong><br>Google-inspired employee experience concept: onboarding, growth, benefits, and employee voice.</td>
+<td width="33%"><img src="assets/showcase/product-design-hero.webp" alt="A product designer compares unbranded prototypes in a bright studio" width="100%"><strong>Product Design</strong><br>Apple-inspired studio concept: product craft, customer research, accessibility, and design systems.</td>
+<td width="33%"><img src="assets/showcase/cloud-engineering-hero.webp" alt="Two platform engineers review a service topology in a modern operations studio" width="100%"><strong>Cloud Engineering</strong><br>Microsoft-inspired newsroom concept: platform reliability, engineering strategy, field impact, and operations.</td>
+<td width="33%"><img src="assets/showcase/people-operations-hero.webp" alt="A colleague welcomes a new teammate in a bright office lounge" width="100%"><strong>People Operations</strong><br>Google-inspired employee experience concept: onboarding, growth, benefits, and employee voice.</td>
 </tr>
 </table>
 
-These are fictional, unaffiliated concepts. People, organizations, stories, and engagement figures are sample data; the artwork is original vector illustration. No company logos are used.
+These are fictional, unaffiliated concepts. People, organizations, stories, and engagement figures are sample data; the original photographs are AI-generated illustrations of those fictional stories, and the vector covers are original. No company logos are used.
 
 Use the [showcase review bar](docs/showcase-quality.md) before a customer presentation. It covers story credibility, responsive behavior, all five views, keyboard access, theme variants, and screenshot framing.
 
 ## Live showcase
 
-The published SharePoint validation page is available at [Editorial News Suite](https://workswithagents.sharepoint.com/sites/spfx-validation-lab/SitePages/Page%285%29.aspx). It runs the deployed SPFx package with the Cloud Engineering edition. The screenshots below are captured from the live web part; the same controls switch between layouts.
+The published SharePoint validation page is available at [Editorial News Suite](https://workswithagents.sharepoint.com/sites/spfx-validation-lab/SitePages/Page%285%29.aspx). It runs the deployed SPFx package with Cloud Engineering as the live default. The captures below show all three pitch editions and the five layouts from the live web part.
 
-<p align="center"><img src="docs/showcase/screenshots/cloud-engineering-broadsheet.png" alt="Cloud Engineering Broadsheet view with a featured story, secondary rail, and topic filters" width="100%"></p>
+| Product Design | Cloud Engineering | People Operations |
+| --- | --- | --- |
+| <img src="docs/showcase/screenshots/product-design-broadsheet.png" alt="Product Design Broadsheet with a photographed prototype review story" width="100%"> | <img src="docs/showcase/screenshots/cloud-engineering-broadsheet.png" alt="Cloud Engineering Broadsheet with a photographed platform engineering story" width="100%"> | <img src="docs/showcase/screenshots/people-operations-broadsheet.png" alt="People Operations Broadsheet with a photographed new teammate welcome story" width="100%"> |
+
+The interface labels fallback stories as fictional. The lead photographs are AI-generated illustrations of those fictional stories, not documentary photos of real teams.
+
+### Five editorial layouts
 
 | Grid | Magazine | Brief | Spotlight |
 | --- | --- | --- | --- |
 | <img src="docs/showcase/screenshots/cloud-engineering-grid.png" alt="Cloud Engineering editorial grid view" width="100%"> | <img src="docs/showcase/screenshots/cloud-engineering-magazine.png" alt="Cloud Engineering magazine split view" width="100%"> | <img src="docs/showcase/screenshots/cloud-engineering-brief.png" alt="Cloud Engineering compact brief view" width="100%"> | <img src="docs/showcase/screenshots/cloud-engineering-spotlight.png" alt="Cloud Engineering spotlight view" width="100%"> |
+
+<details>
+<summary>View the full-length narrow-screen capture</summary>
+<p align="center"><img src="docs/showcase/screenshots/cloud-engineering-mobile.png" alt="Full-length narrow-screen view of the Cloud Engineering newsroom; all six fictional stories stack into one readable column" width="320"></p>
+</details>
 
 ## Five ways to read the newsroom
 

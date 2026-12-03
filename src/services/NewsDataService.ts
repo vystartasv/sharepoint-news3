@@ -134,7 +134,7 @@ export class NewsDataService {
       resolvedSource: 'MockShowcase',
       isFallbackMock: true,
       warningMessage:
-        'No published SharePoint news posts found on this site yet. Showing showcase articles (switchable in Property Pane).',
+        'This site has no published news yet. Showing fictional showcase stories for review.',
     };
   }
 

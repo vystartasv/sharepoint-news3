@@ -12,7 +12,8 @@ describe('editorial pitch editions', () => {
         ids.add(article.id);
         expect(article.title.length).toBeGreaterThan(20);
         expect(article.summary.length).toBeGreaterThan(80);
-        expect(article.bannerImageUrl).toMatch(/^data:image\/svg\+xml/);
+        expect(article.bannerImageUrl).toBeTruthy();
+        expect(article.bannerImageAlt).toBeTruthy();
         expect(article.author.email).toMatch(/@example\.com$/);
         expect(article.sourceOrigin).toBe('MockShowcase');
       });
@@ -29,5 +30,17 @@ describe('editorial pitch editions', () => {
     expect(getMockShowcaseArticles('cloudEngineering')).toBe(
       MOCK_SHOWCASE_ARTICLES_BY_EDITION.cloudEngineering
     );
+  });
+
+  it('uses an original photographic lead image for each pitch edition', () => {
+    Object.values(MOCK_SHOWCASE_ARTICLES_BY_EDITION).forEach((articles) => {
+      expect(articles[0].bannerImageUrl).toContain('.webp');
+      expect(articles[0].bannerImageAlt).not.toMatch(/abstract editorial cover/i);
+    });
+  });
+
+  it('escapes punctuation in vector cover labels', () => {
+    const cover = MOCK_SHOWCASE_ARTICLES_BY_EDITION.peopleOperations[4].bannerImageUrl;
+    expect(decodeURIComponent(cover.split(',')[1])).toContain('LEARNING &amp; GROWTH');
   });
 });
