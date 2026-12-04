@@ -1,6 +1,6 @@
 {
   "name": "spfx-editorial-news-suite",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Open-source SPFx 1.24.2 Editorial News Web Part & Extension Pack with native SharePoint theme integration, 5 editorial layouts, and dual SitePages/List backend.",
   "license": "MIT",
   "private": true,
