@@ -69,11 +69,11 @@ The custom-list reader expects the editorial fields supported by `NewsDataServic
 Requires Node.js 22.14+, 24.12+, or 26 LTS.
 
 ```bash
-npm install
+npm ci
 npm run release
 ```
 
-The production package is written to `sharepoint/solution/spfx-editorial-news-suite.sppkg`. Install it through your SharePoint App Catalog, then add **Editorial News Hub** to a modern page. To preview the pitch content, set **Data Source Mode** to **Showcase** and choose an edition.
+The production package is written to `sharepoint/solution/spfx-editorial-news-suite.sppkg`. Download the same package from [GitHub Releases](https://github.com/vystartasv/sharepoint-news3/releases/latest), install it through your SharePoint App Catalog, then add **Editorial News Hub** to a modern page. Releases are created when a `v*` tag is pushed; maintainers can also run the **Release** workflow for an existing tag. To preview the pitch content, set **Data Source Mode** to **Showcase** and choose an edition.
 
 For local debugging, replace `{tenantDomain}` in `config/serve.json` with your development tenant and make sure the configured modern page exists. Then run `npm run start -- --serve-config=default`; use `newsTicker` or `newsCuration` to debug the matching extension. SPFx Online Workbench has retired, so the configs target modern pages. See [Microsoft's current debugging guide](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/debug-modern-pages).
 

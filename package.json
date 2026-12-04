@@ -1,6 +1,6 @@
 {
   "name": "spfx-editorial-news-suite",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Open-source SPFx 1.24.2 Editorial News Web Part & Extension Pack with native SharePoint theme integration, 5 editorial layouts, and dual SitePages/List backend.",
   "license": "MIT",
   "private": true,
@@ -11,7 +11,7 @@
     "build": "heft build --clean",
     "build:prod": "heft build --clean --production",
     "package": "heft package-solution --production",
-    "release": "heft build --clean --production && heft package-solution --production",
+    "release": "heft test --clean --production && heft package-solution --production",
     "start": "heft start --clean",
     "test": "heft test --clean",
     "clean": "heft clean"
